@@ -5,7 +5,7 @@
   "source_package": "candidate/final_submission",
   "training_executed": false,
   "scope": "Every package file except manifest.json and checksums.sha256. Checksums cover manifest; self excluded.",
-  "notebook_derivation": "Dependency prefixes evidence/ and tables/ moved under model/; Markdown references updated only. Outputs and metadata unchanged.",
+  "notebook_derivation": "Existing official notebook finalized for Pixel Prophets and locked Coordinate-RF. Root paths repaired; prediction generation replaced with saved-prediction loading; rebuilding removed. Historical outputs preserved except non-final-model spatial rows. No notebook execution or scientific changes.",
   "historical_receipts": "model/evidence receipts and SHA256SUMS describe the original package, not this relocation.",
   "files": {
     "model/agf_model.py": {
@@ -114,8 +114,8 @@
       "source": "Approved intake: Coordinate_RF_Presentation_FINAL.pptx; unchanged bytes"
     },
     "README.md": {
-      "sha256": "26fabfef126485ec28cc335345fc6b358c5fd4345f4f97ece8c645eae959b2ca",
-      "bytes": 6489,
+      "sha256": "052cb485a02cfecfca70048dee6a2aa04c66c82e30f78ca90657289b8b77a5fe",
+      "bytes": 6842,
       "source": "Final synchronization navigation documentation"
     },
     "reproduce.py": {
@@ -149,8 +149,8 @@
       "source": "new documentation, wrapper, requirements or path-only notebook derivative"
     },
     "solution_notebook.ipynb": {
-      "sha256": "4a6cada153c8fe8a45e7f0ab5baf5688036f535a40aa7595bfeca1f69844a897",
-      "bytes": 17772,
+      "sha256": "a4e943fdb87990c71e45f6ba75335abfecafcbd5e16a41f89232afaa0d661fbb",
+      "bytes": 15299,
       "source": "new documentation, wrapper, requirements or path-only notebook derivative"
     },
     "written_explanation/written_justification.txt": {

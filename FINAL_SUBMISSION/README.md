@@ -50,7 +50,7 @@ ASTRA scores 0.733037; Coordinate-RF's spatial mean is 0.694216 versus ASTRA's
 | `presentation.pptx`, `presentation.pdf` | Approved final ten-slide deck and matching PowerPoint PDF export |
 | `written_explanation/` | Approved revised written justification |
 | `assets/pixel_prophets_logo.png` | Approved Pixel Prophets team logo |
-| `solution_notebook.ipynb` | Original notebook with dependency paths relocated only |
+| `solution_notebook.ipynb` | Finalized official notebook; saved predictions only, no fitting |
 | `model/` | Frozen state, inference implementation and notebook evidence dependencies |
 | `results_summary/` | Locked CSV tables, report and concise summary |
 | `requirements.txt`, `reproduce.py` | Environment specification and inference dispatcher |
@@ -85,8 +85,12 @@ per class. Optional `query` indices must be unique, valid and disjoint from supp
 The pool contains 25,992 rows in its original order; arbitrary new pools are not
 supported. Never pass query truth to adaptation. Output paths must be new.
 
-For notebook use, start a compatible Jupyter kernel in this folder. Saved outputs
-are inherited, not newly executed here. Raw-data training is not self-contained:
+For notebook use, start a compatible Jupyter kernel in this folder or the repository root.
+The finalized notebook loads saved predictions instead of fitting support RFs.
+Saved outputs are inherited, not newly executed here; non-final-model spatial rows
+were removed without changing Coordinate-RF values. Import checks on this machine
+are blocked by Windows Application Control for scientific-library DLLs; use an
+approved environment before any optional execution. Raw-data training is not self-contained:
 organizer data, Madrid-fitted preprocessing and ordered coordinates are external.
 See [methods](model/reports/METHODS.md). Historical receipts and the historical
 SHA256SUMS under `model/evidence/` describe the original source package, not the
