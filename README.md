@@ -1,4 +1,4 @@
-# Project
+# StatsGeeks: building-age transfer learning, Madrid to Amsterdam
 
 > Team **Pixel Prophets** (3 people) at the StatsGeeks Society Data Science Hackathon, September 2026. **Won the Best F1 Score category out of six teams.**
 
@@ -9,6 +9,8 @@
 **Coordinate-RF — macro-F1: 0.749299 ± 0.005716.**
 
 Locked at **200 labels/class**, across 200 paired, fixed-city random-pixel episodes. The ± value is population SD, not a confidence interval. This is a transductive, full-pool result—not an organizer-held-out or unseen-city score.
+
+The full experiment history is at the tag [`hackathon-full`](https://github.com/jaswin-codes/StatsGeeks/tree/hackathon-full).
 
 # Quick Start
 
@@ -28,15 +30,11 @@ Judges: follow this order; no execution is needed.
 |---|---|
 | `FINAL_SUBMISSION/` | Authoritative current presentation, PDF, justification, logo and unchanged scientific payload |
 | `docs/` | Judge navigation, methodology, reproducibility and one active presentation guide |
-| `presentation/` | Navigation to the final deck; older decks/tooling are historical, not upload targets |
 | `FINAL_SUBMISSION/results_summary/` | Submitted results; there is no root `results/` folder |
 | `FINAL_SUBMISSION/model/` | Submitted model; there is no root `model/` folder |
-| `candidate/` | Canonical scientific reports, models, predictions and experiment history |
-| `reproducibility/` | Integrity records and historical release receipts |
-| `figures/` | Existing figures; canonical scientific figures also remain under `candidate/` |
-| `scripts/` | Existing maintenance and validation utilities; older release checks target older layouts |
-| `data/`, `original/`, `working/` | Supplied data, original notebooks and preserved research work |
-| `archive/` | Superseded presentation materials and historical documentation; not current submission |
+| `candidate/` | Canonical scientific reports, tables, figures, the frozen model and research scripts |
+| `figures/` | Presentation figures; canonical scientific figures are under `candidate/figures/` |
+| `data/`, `original/` | Data instructions and the organiser notebooks |
 
 # Final Deliverables
 
@@ -54,7 +52,7 @@ Judges: follow this order; no execution is needed.
 
 Scientific artifacts are **frozen**: models, predictions, notebooks, evidence, reports, CSVs, methodology and scientific hash files are unchanged by final synchronization. Saved outputs, locked configurations and existing replay evidence document the submitted work.
 
-Safe byte check: from `FINAL_SUBMISSION/`, run `sha256sum -c checksums.sha256`. Only documentation/presentation entries in the distribution manifest were updated. No training, inference or notebook execution was performed. Runtime reproduction is documented in the [submission README](FINAL_SUBMISSION/README.md); it fits support forests and is **not** a release-audit step. Large ignored binaries may be missing from a Git clone—verify the actual upload.
+Safe byte check: from `FINAL_SUBMISSION/`, run `sha256sum -c checksums.sha256`. Only documentation/presentation entries in the distribution manifest were updated. No training, inference or notebook execution was performed. Runtime reproduction is documented in the [submission README](FINAL_SUBMISSION/README.md); it fits support forests and is **not** a release-audit step. Fixed-reference replay of the same frozen model from the repository root: `python -I -B reproduce_best.py --verify --out replay_new`.
 
 The artifact requires the original ordered Amsterdam pool. The additional 800-label development bank, historical audit exposure, weaker spatial results and unresolved organizer eligibility are disclosed in the [justification](FINAL_SUBMISSION/written_explanation/written_justification.txt). See the [inventory and remaining checks](docs/judge/SUBMISSION_INVENTORY.md).
 

@@ -36,7 +36,7 @@ Macro F1 averages class-wise F1 over classes 1–4. Variation is population SD o
 supervision and historical audit exposure limit independence claims. Spatial
 mean/worst 0.694216 / 0.644816 do not beat matched ASTRA (0.696672 / 0.658183).
 
-Sources: [locked report](../../candidate/final_submission/reports/FINAL_REPORT.md),
-[implementation](../../candidate/final_submission/model/agf_model.py),
-[selection lock](../../candidate/final_submission/model/SELECTION_LOCK.json).
+Sources: [locked report](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/final_submission/reports/FINAL_REPORT.md),
+[implementation](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/final_submission/model/agf_model.py),
+[selection lock](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/final_submission/model/SELECTION_LOCK.json).
 Coordinate-RF is the display name; `Coordinate_RF` is the unchanged machine ID.

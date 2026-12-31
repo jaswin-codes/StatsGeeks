@@ -37,4 +37,4 @@ See [spatial report](SPATIAL_ANALYSIS.md), [directional/summary table](../tables
 ## Discussion and reproducibility
 Coordinate_RF remains the development-locked packaged model for this random-pixel/full-pool use case, not a universal winner. Historical ASTRA's earlier 0.735239 remains historical; it used a different protocol. The publication build recomputed all 4,000 confusion/metric records from saved predictions and confirmed support/development exclusions. Ten fresh fixed-reference prediction arrays matched exactly. The previously completed full fresh-source replay remains preserved, not rerun.
 
-The [figure manifest](../publication/FIGURE_MANIFEST.json) provides captions and PNG/SVG/PDF paths. [Diagnostic limitations](DIAGNOSTIC_LIMITATIONS.md) and [methods](METHODS.md) define the scope of every claim.
+The [figure manifest](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/publication/FIGURE_MANIFEST.json) provides captions and PNG/SVG/PDF paths. [Diagnostic limitations](DIAGNOSTIC_LIMITATIONS.md) and [methods](METHODS.md) define the scope of every claim.

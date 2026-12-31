@@ -18,7 +18,7 @@
 
 ## Version policy
 
-Do not upload `presentation/Coordinate-RF_Judges.*`, `presentation/StatsGeeks_BuildingAge.*`, historical candidate packages or safety snapshots as the current deck. They remain historical to preserve reference paths and seals. Replaced package presentation files and the old distribution seal are in [presentation history](../../archive/presentation_history/). All intake files were preserved before `new/` was removed; its OneNote index is archived, not submitted.
+Do not upload `presentation/Coordinate-RF_Judges.*`, `presentation/StatsGeeks_BuildingAge.*`, historical candidate packages or safety snapshots as the current deck. They remain historical to preserve reference paths and seals. Replaced package presentation files and the old distribution seal are in [presentation history](https://github.com/jaswin-codes/StatsGeeks/tree/hackathon-full/archive/presentation_history). All intake files were preserved before `new/` was removed; its OneNote index is archived, not submitted.
 
 ## Consistency warnings and human actions
 

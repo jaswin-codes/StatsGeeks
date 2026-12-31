@@ -2,7 +2,7 @@
 
 ## Safe verification now
 
-Use the current distribution byte check below. The older `scripts/validate_release.py` targets the previous release layout and baseline; it is historical, not the final synchronization verdict. It was not rerun and its receipts were not overwritten. Current static checks are recorded in [final synchronization validation](../../reproducibility/final_sync/validation.json).
+Use the current distribution byte check below. The older `scripts/validate_release.py` targets the previous release layout and baseline; it is historical, not the final synchronization verdict. It was not rerun and its receipts were not overwritten. Current static checks are recorded in [final synchronization validation](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/reproducibility/final_sync/validation.json).
 
 For an independent shell checksum check:
 
@@ -35,10 +35,10 @@ Both `reproduce.py --verify` and `reproduce.py --support` **fit support-set rand
 
 ## Evidence locations
 
-- [Earlier release baseline and inventory](../../reproducibility/release/): every pre-existing project file except Git internals, environments and bytecode caches.
-- [Earlier static validation receipts](../../reproducibility/repository_polish/): historical packaging checks; not proof of current runtime execution.
+- [Earlier release baseline and inventory](https://github.com/jaswin-codes/StatsGeeks/tree/hackathon-full/reproducibility/release): every pre-existing project file except Git internals, environments and bytecode caches.
+- [Earlier static validation receipts](https://github.com/jaswin-codes/StatsGeeks/tree/hackathon-full/reproducibility/repository_polish): historical packaging checks; not proof of current runtime execution.
 - [Frozen scientific reproduction guide](../../candidate/reports/REPRODUCIBILITY.md): original seeds, environment and historical commands.
 - [Distribution manifest](../../FINAL_SUBMISSION/manifest.json): current package membership. Presentation, justification, logo and README entries alone were refreshed; scientific entries retain their original values.
-- [Final synchronization receipt](../../reproducibility/final_sync/validation.json): byte preservation, approved-file copy provenance, PDF text and active-navigation checks.
+- [Final synchronization receipt](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/reproducibility/final_sync/validation.json): byte preservation, approved-file copy provenance, PDF text and active-navigation checks.
 
 The approved ten-slide deck and matching PowerPoint PDF are now inside `FINAL_SUBMISSION/`. The old presentation and distribution seal are archived under `archive/presentation_history/pre_final_sync/`. Scientific hash files were neither rewritten nor regenerated. Before/after digest comparisons are read-only integrity verification, not regenerated scientific manifests. Presentation export does not execute model code.

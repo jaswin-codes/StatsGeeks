@@ -1,7 +1,7 @@
 # Reproducibility
 
 ## Environment and provenance
-The captured environment is Python 3.14.6, Windows 11 (build 26200), NumPy 2.5.3, SciPy 1.18.1 and scikit-learn 1.9.0. Full package versions, OS, CPU identifier, physical/logical CPU counts, RAM, UTC timestamp, Git commit and an explicit dirty-worktree flag are in [environment_summary.json](../reproducibility/environment_summary.json). Current Git HEAD alone does not identify this worktree: SHA256 manifests and the pre-publication diff/status preserve that distinction. No Git history was rewritten or commits created.
+The captured environment is Python 3.14.6, Windows 11 (build 26200), NumPy 2.5.3, SciPy 1.18.1 and scikit-learn 1.9.0. Full package versions, OS, CPU identifier, physical/logical CPU counts, RAM, UTC timestamp, Git commit and an explicit dirty-worktree flag are in [environment_summary.json](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/environment_summary.json). Current Git HEAD alone does not identify this worktree: SHA256 manifests and the pre-publication diff/status preserve that distinction. No Git history was rewritten or commits created.
 
 Only relevant thread/determinism environment variables are recorded; arbitrary environment variables may contain credentials and were deliberately not dumped. Frozen inference sets OMP, MKL and OpenBLAS threads to one, uses threadpoolctl limits, and retains the original RF fit worker count. Publication profiling uses the same model code. Version pins are in [requirements-repro.txt](../../requirements-repro.txt). Availability of these exact wheels and cross-platform bit equality have not been independently certified.
 
@@ -55,12 +55,12 @@ The package is not valid for arbitrary reordered or unseen target pools. Hash ch
 
 ## Manifests and validation
 - [SHA256SUMS.json](../../SHA256SUMS.json): publication distribution file hashes; excludes itself to avoid self-reference.
-- [Freeze baseline](../reproducibility/freeze_before.json): pre-publication protected code, artifacts and original evidence hashes.
-- [Source manifest](../reproducibility/source_manifest.json): direct numerical evidence inputs.
-- [Command manifest](../reproducibility/command_manifest.json): commands executed, intended replay order and failure recovery.
-- [Directory hashes](../reproducibility/directory_hashes.json): SHA256 of sorted `relative/path + NUL + file_digest + LF` entries per directory, over the documented seal scope, excluding circular seal files.
-- [Artifact manifest](../reproducibility/artifact_manifest.json): path, size, role and digest inventory.
-- [Validation](../reproducibility/final_validation.json): freeze, figure, table and link checks.
+- [Freeze baseline](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/freeze_before.json): pre-publication protected code, artifacts and original evidence hashes.
+- [Source manifest](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/source_manifest.json): direct numerical evidence inputs.
+- [Command manifest](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/command_manifest.json): commands executed, intended replay order and failure recovery.
+- [Directory hashes](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/directory_hashes.json): SHA256 of sorted `relative/path + NUL + file_digest + LF` entries per directory, over the documented seal scope, excluding circular seal files.
+- [Artifact manifest](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/artifact_manifest.json): path, size, role and digest inventory.
+- [Validation](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/candidate/reproducibility/final_validation.json): freeze, figure, table and link checks.
 
 No competitor code, results, figures or forensic workflows are consumed by publication scripts or included in the allowlisted submission archive. Original research paths are retained outside that export where needed for provenance. The export contains inference state, saved evaluation evidence, preprocessed data and publication assets; it supports inference and numerical publication replay without raw parquet files. Raw-data-to-preprocessed rebuilding still requires organizer data and the historical notebook environment; it was not repeated or certified here. Redistribution permission must be checked before public upload of data-bearing archives.
 

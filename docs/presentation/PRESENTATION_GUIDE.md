@@ -2419,7 +2419,7 @@ E1 **FALSIFIED**; E2 **INCONCLUSIVE** (+0.004953 at 25 shots, below +0.0100); E3
 ````````text
 # Presentation outline
 
-The authoritative outline and speaker handoffs are in [presentation/README.md](../../presentation/README.md); the editable source is [build_judge_deck.py](../../presentation/build_judge_deck.py).
+The authoritative outline and speaker handoffs are in [presentation/README.md](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/presentation/README.md); the editable source is [build_judge_deck.py](https://github.com/jaswin-codes/StatsGeeks/blob/hackathon-full/presentation/build_judge_deck.py).
 
 The ten-slide narrative covers abstract/problem, motivation/data, low-label challenge, pipeline, design contribution, learning curve, paired interpretation, spatial limitations, reproducibility and future work. It addresses all three rubric pillars without changing results.
 
